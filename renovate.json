@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "packageRules": [
+    {
+      "matchDatasources": ["pypi"],
+      "matchPackageNames": ["docopt"],
+      "replacementName": "docopt-ng",
+      "replacementVersion": "0.6.3"
+    }
+  ]
+}
